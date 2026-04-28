@@ -16,3 +16,6 @@ GUIDE.md
 
 # Qoder
 .qoder.json
+
+# Local backup snapshots
+*.pre-menucontrol
